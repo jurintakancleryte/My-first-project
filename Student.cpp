@@ -15,15 +15,15 @@
 
 using namespace std;
 
-// Degautl constructor
+// Default constructor
 Student::Student() : homework_(), exam_(0.0) {}
 // created a studetn with empty name and all other default values
 
 // Parameterized constructor
-Student::Student(const string &name, const string &surname, const vector<int> &homework, double exam)
+Student::Student(const string &name, const string &surname,
+                 const vector<int> &homework, double exam)
+    : Human(name, surname), homework_(homework), exam_(exam)
 {
-    homework_ = homework;
-    exam_ = exam;
 }
 
 // Dectructor
@@ -31,6 +31,8 @@ Student::~Student()
 {
     // Standard library members (string, vector) automatically release their own resources.
     // Explicit destructor body satisfies the Rule of Three requirement.
+
+    // netinka !!!
 }
 
 // Copy constructor
@@ -52,7 +54,7 @@ Student &Student::operator=(const Student &other)
     return *this; // Return *this for assignment chaining (e.g. s1 = s2 = s3)
 }
 
-void Student::print(ostream &out) const  //implimentation of pure virtual function
+void Student::print(ostream &out) const // implimentation of pure virtual function
 {
     out << firstName_ << " " << lastName_;
     for (int hw : homework_)
@@ -198,7 +200,7 @@ bool Student::readFromStream(istream &is, int homeworkCount)
 //     return os;
 // }
 
-ostream& operator<<(ostream& os, const Student& s)
+ostream &operator<<(ostream &os, const Student &s)
 {
     s.print(os);
     return os;

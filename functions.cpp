@@ -889,6 +889,12 @@ void demonstrateMemoryAddresses()
     // Self-assignment test via pointer (exercises if (this != &other) guard)
     Student *selfPtr = &testStudent;
     testStudent = *selfPtr;
+
+    // Student b(testStudent);
+    // Student c;
+    // c=b;
+    // human z;
+
     cout << "State after self-assignment:    " << testStudent << " (safe, unchanged)\n";
 
     // Destructor lifetime demonstration
