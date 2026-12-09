@@ -173,10 +173,10 @@
     > **Note:** Capture and place your screenshots in a `screenshots/` folder (or update the paths below) before creating your final V2.0 release.
      
     1. **Main Application Running (Menu, File Loading / Grade Display & Option 7 Demo)**
-       
+       <img width="348" height="159" alt="Screenshot 2026-12-09 170822" src="https://github.com/user-attachments/assets/339f193a-ecb4-4321-bdeb-839cda42310c" />
      
     2. **Unit Tests Execution (`ctest` / `student_tests` Output)**
-     
+    <img width="753" height="552" alt="image" src="https://github.com/user-attachments/assets/349825e5-15e5-4e2a-a886-6e3071ac3759" />
 
     3. **Doxygen HTML Documentation (`html/index.html` Class Hierarchy / Student Class)**
-
+    <img width="2540" height="1077" alt="image" src="https://github.com/user-attachments/assets/a1594416-fb4e-4ab6-9ae1-99e3d498e9e6" />
